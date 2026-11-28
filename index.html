@@ -22,7 +22,7 @@
 <main>
   <p class="tag">POLAY PRODÜKSİYON</p>
   <h1>Gizlilik Politikası</h1>
-  <p class="meta"><strong>Namaz Vakitleri &amp; Kıble</strong> · Son güncelleme: 6 Kasım 2026</p>
+  <p class="meta"><strong>Namaz Vakitleri &amp; Kıble</strong> · Son güncelleme: 28 Kasım 2026</p>
   <p>Bu politika, Polay Prodüksiyon tarafından sunulan Namaz Vakitleri &amp; Kıble Android uygulamasında verilerin nasıl işlendiğini açıklar. Uygulamayı kullanarak aşağıdaki uygulamaları görebilirsiniz. Bu metin, uygulama ve kullanılan SDK sürümleri değiştikçe güncellenir.</p>
 
   <h2>1. Sorumlu ve iletişim</h2>
@@ -37,22 +37,29 @@
 
   <h2>4. Konum</h2>
   <p>Konum izni yalnızca siz konum gerektiren bir özelliği başlattığınızda, uygulama kullanımdayken istenir. Konum; yakın camileri bulma, mesafeyi hesaplama veya konuma göre şehir/ilçe seçimine yardımcı olma amacıyla kullanılır. Uygulama arka planda konum takibi yapmaz. İzin vermezseniz kayıtlı/seçili şehrinizi kullanabilir veya ilgili özelliği kullanmayabilirsiniz.</p>
-  <p>Yakındaki camiler ve adres araması sırasında yaklaşık koordinatlarınız OpenStreetMap altyapısındaki Nominatim ve/veya Overpass hizmetlerine gönderilebilir. Harita kutucukları, arama ve yön tarifi bağlantıları OpenStreetMap hizmetlerini kullanır. OpenStreetMap hizmetleri, istekleri kendi hizmetlerini sunmak ve kendi politikalarına göre işletmek için alır.</p>
+  <p>Yakındaki camiler ve adres araması sırasında konumunuz veya seçili namaz bölgenizin koordinatları Nominatim (nominatim.openstreetmap.org) ve Overpass (overpass-api.de; yedek: overpass.kumi.systems) hizmetlerine HTTPS üzerinden gönderilir. 1.0.6 ve sonraki sürümlerde gönderilen enlem ve boylam üç ondalık basamağa yuvarlanır; arama alanının sınırları da aynı hassasiyetle gönderilir. Örneğin 41.123456789 / 29.987654321 yerine 41.123 / 29.988 gönderilir. 0,001 derece enlem yaklaşık 111 metredir; boylamdaki karşılığı enleme göre değişir. Bu sınırlama anonimleştirme değildir ve gönderilen bilgi Google Play tanımında hâlâ <strong>kesin konum</strong> sayılır. Daha hassas cihaz konumu mesafe hesabında cihaz içinde kullanılabilir.</p>
+  <p>Harita kutucuğu istekleri görüntülediğiniz bölgeyi ve yakınlaştırma düzeyini OpenStreetMap'e (tile.openstreetmap.org) bildirir; buradan hassas bir bölge çıkarılabilir. Yol tarifini açmayı seçerseniz üç ondalık basamağa yuvarlanmış başlangıç koordinatı ve hedef caminin koordinatı tarayıcıdaki OpenStreetMap sayfasına ve seçili rota sağlayıcısına (FOSSGIS/OSRM) iletilebilir. Üçüncü taraf hizmetler IP adresinizi ve istek bilgilerini kendi politikalarına göre işleyebilir.</p>
+  <p class="notice">Önceki sürümler (1.0.5 ve öncesi), cami/adres aramalarında ve yol tarifi başlangıcında cihazdan alınan koordinatları ondalık basamaklarını sınırlamadan gönderebilir. Konum izni vermemek, seçili şehirle devam etmek veya bu özellikleri kullanmamak mümkündür.</p>
 
   <h2>5. Bildirimler ve alarmlar</h2>
   <p>Namaz vakti, ezan ve benzeri hatırlatmalar Android cihazınızda yerel olarak planlanır. Uygulama bu hatırlatmalar için kendi sunucusundan push bildirimi göndermez ve push tokenı toplamaz. Bildirim iznini ve cihazınızdaki alarm ayarlarını Android sistem ayarlarından yönetebilirsiniz.</p>
 
   <h2>6. Üçüncü taraf hizmetler</h2>
-  <p>Özellikleri sağlamak için uygulama, seçiminize ve kullanımınıza bağlı olarak aşağıdaki hizmetlerden içerik veya harita verisi isteyebilir. Bu isteklere IP adresi, cihaz/ağ isteği bilgileri ve talep edilen içerik ya da yaklaşık konum gibi teknik bilgiler eşlik edebilir. Bu hizmetlerin kendi veri uygulamaları ilgili sağlayıcının politikasına tabidir.</p>
+  <p>Özellikleri sağlamak için uygulama, seçiminize ve kullanımınıza bağlı olarak aşağıdaki hizmetlerden içerik veya harita verisi isteyebilir. Bu isteklere IP adresi, cihaz/ağ isteği bilgileri ve talep edilen içerik ya da yukarıda açıklanan kesin konum bilgisi eşlik edebilir. Bu hizmetlerin kendi veri uygulamaları ilgili sağlayıcının politikasına tabidir.</p>
   <ul>
-    <li><strong>OpenStreetMap:</strong> harita kutucukları ve cami/adres araması. <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">Gizlilik bilgisi</a></li>
+    <li><strong>OpenStreetMap ve arama/rota sağlayıcıları:</strong> OpenStreetMap harita kutucukları ve yön tarifi sayfası, Nominatim adres/cami araması, Overpass API ve Kumi Systems yedek araması, FOSSGIS/OSRM rota hizmeti. Bu hizmetlerin işletmecileri farklı olabilir. <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap gizlilik bilgisi</a></li>
     <li><strong>Diyanet:</strong> seçilen ilçe için namaz vakitleri ve Kur’an içeriği. <a href="https://www.diyanet.gov.tr/">Diyanet</a></li>
-    <li><strong>Kur’an görseli ve ses sağlayıcıları:</strong> seçilen sayfa/ayet/sureyi sunmak için Quran.com altyapısı, Islamic Network, MP3Quran ve Quranicaudio gibi içerik sunucuları.</li>
+    <li><strong>Kur’an, meal ve tefsir sağlayıcıları:</strong> Quran.com altyapısı, QuranEnc (quranenc.com), Islamic Network (cdn.islamic.network), MP3Quran (cdn.mp3quran.net), Quranicaudio (download.quranicaudio.com), EveryAyah (everyayah.com) ve HisnMuslim (www.hisnmuslim.com); seçilen sayfa, ayet, sure, meal ve tefsir içeriği.</li>
+    <li><strong>Diğer ses sağlayıcıları:</strong> İslamcan (www.islamcan.com) ezan sesleri, Mixkit (assets.mixkit.co) bildirim sesleri ve Turkuvaz (audios.tmgrup.com.tr) hac/umre ses içerikleri.</li>
+    <li><strong>Siirt Sancaklar Çarşı Camii:</strong> www.siirtsancaklarcarsicamii.com/vefat-ve-taziye/ adresinden vefat ve taziye duyuruları. Bu istek konum koordinatı içermez. 1.0.6 ve sonraki sürümlerde yalnız HTTPS denenir; güvenli bağlantı kurulamazsa içerik yüklenmez ve kullanıcıya hata gösterilir.</li>
+    <li><strong>Harici kaynak bağlantıları:</strong> Seçtiğiniz kaynaklar tarayıcıda Diyanet, DergiPark, TDV İslâm Ansiklopedisi, Nusuk, Suudi Arabistan Sağlık Bakanlığı ve my.gov.sa gibi siteleri açabilir. Açılan sitelerin istekleri kendi gizlilik ve güvenlik koşullarına tabidir.</li>
   </ul>
   <p>Uygulama bu sağlayıcıların saklama sürelerini veya sunucu kayıtlarını kontrol etmez. Ayrıntılar için ilgili sağlayıcının güncel gizlilik ve hizmet koşullarını inceleyin.</p>
 
   <h2>7. Güvenlik ve saklama</h2>
-  <p>Uygulamanın çevrimiçi servis bağlantıları HTTPS üzerinden yapılır. Uygulama içi tercihler ve önbellekler cihazınızda, uygulamanın Android tarafından ayrılmış alanında tutulur. Harici hizmetlere ulaşan istek kayıtları ise ilgili hizmet sağlayıcısının saklama ve güvenlik uygulamalarına tabidir.</p>
+  <p>1.0.6 ve sonraki sürümlerde uygulamanın servis adresleri HTTPS kullanır ve Android ağ yapılandırmasında şifresiz HTTP istisnası bulunmaz. Konum aramaları ve taziye istekleri otomatik yönlendirmeleri izlemez; HTTPS'den HTTP'ye geçiş yapılmaz. Taziye kaynağı geçerli HTTPS sunmuyorsa bağlantı başarısız olur; sertifika doğrulaması kapatılmaz ve HTTP'ye geri dönülmez. Tarayıcıda açılan harici sayfaların sonraki bağlantıları ilgili siteye tabidir.</p>
+  <p class="notice">Önceki sürümlerde (1.0.5 ve öncesi) taziye içeriği şifresiz HTTP üzerinden alınır. Bu bağlantıda IP adresi ve talep edilen sayfa gibi istek bilgileri ağ üzerinden şifresiz geçebilir; içerik aktarım sırasında okunabilir veya değiştirilebilir. Bu nedenle önceki sürümler için tüm bağlantıların HTTPS olduğu beyanı geçerli değildir.</p>
+  <p>Uygulama içi tercihler ve önbellekler cihazınızda, uygulamanın Android tarafından ayrılmış alanında tutulur. Harici hizmetlere ulaşan istek kayıtları ise ilgili hizmet sağlayıcısının saklama ve güvenlik uygulamalarına tabidir.</p>
 
   <h2>8. Çocukların gizliliği</h2>
   <p>Uygulama belirli bir yaş grubuna yönelik kişisel veri profili oluşturmaz ve çocuklardan bilerek hesap bilgisi toplamaz. Uygulama kullanımı sırasında üçüncü taraf hizmetlerin teknik kayıtları oluşabileceği yukarıda açıklanmıştır.</p>
@@ -64,3 +71,4 @@
 </main>
 </body>
 </html>
+
